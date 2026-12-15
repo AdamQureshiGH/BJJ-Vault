@@ -1,0 +1,14 @@
+# Obsidian workspace layouts (prevent desktop/mobile conflicts)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Obsidian cache and trash
+.obsidian/cache
+.obsidian/*.cache
+.obsidian/plugins/*/cache/
+.trash/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

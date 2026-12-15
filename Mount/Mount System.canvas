@@ -1,0 +1,24 @@
+{
+	"nodes":[
+		{"id":"890f318ea2ef05d8","type":"text","text":"Side Control","x":-77,"y":-404,"width":250,"height":60},
+		{"id":"bfc4feb6548b9b21","type":"text","text":"**Once you have shelfed their arm**, you can get the shin on their belly without them establishing elbow-knee connection.\n","x":-116,"y":280,"width":328,"height":137},
+		{"id":"a31b60753a890fe2","type":"file","file":"Passing_to_Shelf.md","x":-241,"y":-260,"width":578,"height":487},
+		{"id":"7f55ec075b845809","type":"file","file":"Mount/Shin Mount.md","x":-152,"y":480,"width":400,"height":400},
+		{"id":"7b22bc135715fd8e","type":"text","text":"Side Control Attacks From pinned arm\n","x":-1234,"y":-80,"width":225,"height":64},
+		{"id":"096332721ba8aa4d","type":"text","text":"## Pass off Method\n\n1. Pressure your near hip into their legs  \n2. Then move your knee onto their centerline  \n3. Then cross slide your knee onto the bicep  \n4. Switch knee that controls the bicep","x":1000,"y":-162,"width":402,"height":292},
+		{"id":"bda8585c19cc61fe","type":"file","file":"Mounting_DoubleUnders_OverUnders.md","x":-1945,"y":480,"width":711,"height":360},
+		{"id":"7f9a368ef0b0db5e","type":"text","text":"## Mounting: Reverse Underhook\n\nFrom your sit out towards the legs, they can escape by either trying to bridge you up, or push you down their legs.\n\n---\n\n### Your Elbow Around their Arm\n\n- Keep your hand by your neck so when they extend their arm to bridge you, you can inside bicep tie and isolate their arm for kimura\n- They will tuck their arm to prevent the kimura, so now pull their legs\n","x":636,"y":153,"width":565,"height":387},
+		{"id":"4fe71cbe856ce30b","type":"text","text":"1. Connect your bottom knee to their hip and step over their legs\n\n2.Lift up their hips and backheel to connect your sole and and knee and create a wedge (Like Khabib)\n\n3. As you drive your knee to the other hip, swish your other leg under their two legs","x":992,"y":796,"width":428,"height":244},
+		{"id":"68d3b4bd0fcc70eb","type":"text","text":"1. Connect your bottom knee to their hip and step over their legs\n    \n2. Use your hips and elbow to flare out their arms\n    \n3. Drive both knees up to mount","x":360,"y":796,"width":334,"height":161}
+	],
+	"edges":[
+		{"id":"2bb346c889fbdec5","fromNode":"890f318ea2ef05d8","fromSide":"bottom","toNode":"a31b60753a890fe2","toSide":"top"},
+		{"id":"bc6704dd0c88cd8f","fromNode":"a31b60753a890fe2","fromSide":"left","toNode":"7b22bc135715fd8e","toSide":"right","color":"2","label":"If they dont bridge to get their arm out\n\n"},
+		{"id":"723899f1d93e61bb","fromNode":"a31b60753a890fe2","fromSide":"bottom","toNode":"bfc4feb6548b9b21","toSide":"top"},
+		{"id":"23e2620b3bd9248c","fromNode":"bda8585c19cc61fe","fromSide":"right","toNode":"7f55ec075b845809","toSide":"left","color":"2","label":"Since your head is on the near side, it is hard for them to upa while transitioning"},
+		{"id":"65bef37eef54651b","fromNode":"bfc4feb6548b9b21","fromSide":"bottom","toNode":"7f55ec075b845809","toSide":"top"},
+		{"id":"610b48e82a304c3f","fromNode":"a31b60753a890fe2","fromSide":"right","toNode":"096332721ba8aa4d","toSide":"left","label":"If you have trouble gaining shin pin"},
+		{"id":"3ac10e92b9e71537","fromNode":"7f9a368ef0b0db5e","fromSide":"bottom","toNode":"68d3b4bd0fcc70eb","toSide":"top","label":"They dont get elbow on inside hip"},
+		{"id":"25ba0f0abb89b4a0","fromNode":"7f9a368ef0b0db5e","fromSide":"bottom","toNode":"4fe71cbe856ce30b","toSide":"top","label":"They do"}
+	]
+}
