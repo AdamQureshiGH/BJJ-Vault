@@ -1,6 +1,10 @@
 [
   "obsidian-tasks-plugin",
+<<<<<<< HEAD
   "obsidian-importer",
   "obsidian-git",
   "image-converter"
+=======
+  "obsidian-importer"
+>>>>>>> origin/origin
 ]
